@@ -1,0 +1,171 @@
+body{
+    font-family: 'Roboto', sans-serif;
+}
+
+.logo img{
+    width: 60px;
+    height: auto;
+}
+
+.nav ul{
+    margin-left: 350px !important;
+    margin-right: auto !important;
+    font-size: 20px;
+}
+
+.nav-item a{
+    color: #00AEEF !important;
+    font-weight: 500;
+    margin-right: 40px;
+    opacity: 50%;
+}
+
+.nav-item a:hover{
+    text-decoration: underline;
+}
+
+.act a{
+    opacity: 100%;
+}
+
+.p-btn{
+    padding: 16px 32px !important;
+    border: #00AEEF solid 1px !important;
+    color: #00AEEF;
+    font-weight: bold;
+    transition: .5s;
+}
+
+.p-btn:hover{
+    background-color: #00AEEF !important;
+    color: white;
+}
+
+.s-btn{
+    padding: 16px 32px !important;
+    background-color: #00AEEF !important;
+    border-style: none !important;
+    color: white;
+    font-weight: bold;
+    transition: .5s;
+}
+
+.s-btn:hover{
+    opacity: 80%;
+}
+
+.hero{
+    padding-top: 40px;
+    padding-bottom: 215px;
+}
+
+.big-text h1{
+    color: #00AEEF;
+    padding-top: 60px;
+    margin-bottom: 10px;
+    font-size: 80px;
+}
+
+.small-text h4{
+    color: #00AEEF;
+    padding-bottom: 20px;
+    font-size: 32px;
+}
+
+.hero button{
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+.features{
+    background-color: #EEEEEE;
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+.fea-txt h1{
+    color: #00AEEF;
+    font-weight: bold;
+}
+
+.features-box img{
+    background-color: #00AEEF;
+    padding: 40px;
+    border: #00AEEF solid 1px;
+    border-radius: 10px;
+    margin-top: 60px;
+}
+
+.features-box p{
+    margin-top: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #00AEEF;
+}
+
+.location{
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+.loc-txt{
+    color: #00AEEF;
+    font-weight: bold;
+}
+
+.location-box img{
+    max-width: 320px;
+    height: auto;
+    margin-top: 60px;
+}
+
+.location-box p{
+    margin-top: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #00AEEF;
+}
+
+.footer{
+    background-color: #00AEEF;
+    padding: 20px 30px;
+}
+
+@media (max-width: 991px) {
+    .nav ul{
+        margin-top: 30px;
+        margin-left: 13px !important;
+        margin-right: auto !important;
+    }
+}
+
+@media (max-width: 575px) {
+    .hero{
+        padding-left: 50px;
+    }
+}
+
+@media (max-width: 330px) {
+    .location-box img{
+        max-width: 220px;
+        height: auto;
+    }
+
+    .big-text h1{
+        font-size: 50px !important;
+    }
+
+    .small-text h4{
+        font-size: 22px !important;
+    }
+}
+
+@media (max-width: 414px) {
+    .big-text h1{
+        font-size: 60px;
+    }
+
+    .small-text h4{
+        font-size: 28px;
+    }
+}
